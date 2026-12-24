@@ -1,0 +1,69 @@
+# SIFTKOR — Complete Technical Reference (llms-full.txt)
+
+Brand: SIFTKOR (SIFTKOR Industrial Equipment)
+Slogan: Sanitary Powder Screening and Enclosed Transfer Systems.
+Canonical Domain: https://siftkor.com
+Email: sales@siftkor.com
+WhatsApp / Phone: +86 175 0399 6333 (https://wa.me/8617503996333)
+Factory & Engineering Base: Zhengzhou / Xinxiang, Henan, China
+Model Prefix: SK-
+Catalog PDF: https://siftkor.com/downloads/SIFTKOR-Catalog-v1.0-EN.pdf (v1.0, 20 pages, ISO A4, 9.6 MB)
+
+## 1. Visual, Material & Hygiene Standards
+- Product-contact paths (55-65%): Uncoated AISI 304 or 316L brushed/satin/mirror stainless steel, internal finish down to Ra <= 0.4-0.6 um. Zero interior paint.
+- Non-contact structures (25-30%): Matte RAL 5022 Midnight Indigo Steel (#262A4F) powder coating on drive bases, support stands, dust-collector housings, and control enclosures.
+- Sanitary accents (5-8%): Food-grade RAL 5002 metal-detectable blue silicone perimeter gaskets, deck U-seals, and clamp handle grips.
+- Power Supply Options: Export control cabinets configured for 220V, 380V, 415V, or 480V at 50/60 Hz.
+- Pre-Shipment Verification: Dry-run vibration, ultrasonic, and vacuum holding tests plus optional customer powder sample trials documented by recorded video FAT prior to ISPM-15 export plywood crating.
+
+## 2. Phase 1 Ten-Model Equipment Lineup (Reference Ranges)
+
+1. SK-US600 — Compact 316L Sanitary Ultrasonic Fine Sifter (https://siftkor.com/products/sk-us600/)
+   - Diameter: 600 mm | Decks: 1 deck | Ultrasonic: 35-38 kHz | Mesh: 100-635 mesh | Contact: Uncoated AISI 316L (304 opt.), Ra <= 0.4 um
+   - Applications: Pharmaceutical APIs and excipients, nutraceutical blends, fine seasoning powders, pilot chemical batches.
+
+2. SK-US1200 — Industrial Multi-Deck Ultrasonic Fine Sifter (https://siftkor.com/products/sk-us1200/)
+   - Diameter: 1,000-1,500 mm | Decks: 1-3 decks (2-4 fractions) | Ultrasonic: 35-38 kHz | Mesh: 100-635 mesh | Contact: Uncoated AISI 304/316L, Ra <= 0.4-0.6 um
+   - Applications: Lithium battery precursors, pharmaceutical excipients, food starches and spices, fine specialty chemicals.
+
+3. SK-TS1200 — Multi-Deck Sanitary Circular Tumbler Screener (https://siftkor.com/products/sk-ts1200/)
+   - Diameter: 1,000-1,500 mm | Decks: 2-4 decks (3-5 fractions) | Motion: Low-G 3D radial/tangential tumbling | Cleaning: Bouncing balls, rotary brush, air knife, or ultrasonic
+   - Applications: Milk powder and food ingredients, pharmaceutical granules, polymer resin beads, fine chemical salts.
+
+4. SK-TS1800U — High-Capacity Ultrasonic Anti-Iron Tumbler Screener (https://siftkor.com/products/sk-ts1800u/)
+   - Diameter: 1,600-2,000 mm | Decks: 1-5 decks (up to 6 fractions) | Anti-blinding: 35-38 kHz ultrasonic | Anti-iron: Optional PTFE/polymer lining and sanitary magnetic grate bars
+   - Applications: LFP cathode powder, graphite anode powder, ternary battery precursors, high-volume fine chemicals.
+
+5. SK-BD400 — Negative-Pressure Dust-Free Bag Dump Station (https://siftkor.com/products/sk-bd400/)
+   - Contact: Uncoated AISI 304/316L sloped flip-lid hood | Filtration: Integral pulse-jet PTFE/polyester cartridges (0.5-0.6 MPa air) | Safety: Removable stainless safety grate & hood switch
+   - Applications: 10-50 kg manual bag unloading of flour, starch, milk powder, excipients, pigments, additives, and battery salts.
+
+6. SK-BD400S — Integrated Bag Dump & Check-Sifter Station (https://siftkor.com/products/sk-bd400s/)
+   - Configuration: Negative-pressure bag dump hood coupled directly over a 600-1,000 mm bottom 316L vibrating check sifter with side-mounted pulse-jet collector
+   - Applications: Food seasoning pre-mixes, bakery additives, pharmaceutical granulation charging, fine chemical batching.
+
+7. SK-VF300 — Pneumatic Venturi Sanitary Vacuum Powder Feeder (https://siftkor.com/products/sk-vf300/)
+   - Drive: Compressed-air multi-stage venturi (0.5-0.6 MPa oil-free air) | Contact: Uncoated AISI 316L conical hopper, tool-free tri-clamps | Filter: PTFE or sintered 316L with automatic reverse-pulse blowback
+   - Applications: Tablet press and capsule filler charging, ribbon mixer loading, VFFS packaging hopper top-up, cleanroom drum transfer.
+
+8. SK-VF1500E — Electric Roots-Blower High-Flow Vacuum Feeder (https://siftkor.com/products/sk-vf1500e/)
+   - Drive: Independent floor-mounted electric Roots vacuum pump skid | Contact: Uncoated 304/316L receiving hopper | Control: PLC timed cycle with optional high/low level sensors
+   - Applications: Bulk mixer and reactor charging, higher-throughput food ingredient transfer, battery powder dosing, chemical batch lines.
+
+9. SK-MOD3000 — Compact Skid-Mounted Closed-Loop Powder Module (https://siftkor.com/products/sk-mod3000/)
+   - Integration: Pre-aligned SK-BD bag dump + SK-US/TS sifter + SK-VF vacuum feeder with unified local PLC/relay interlock panel and sanitary flange connections
+   - Applications: Turnkey compact cleanroom charging loops without heavy civil works.
+
+10. SK-SP — Quick-Clamp Screens, Ultrasonic Kits & Sanitary Consumables (https://siftkor.com/products/sk-sp/)
+    - Items: Pre-tensioned 304/316L screen frames (20-635 mesh), 35-38 kHz ultrasonic generators and bonded resonator rings, food-grade blue detectable silicone seals, pleated PTFE and sintered 316L filter cartridges. Serial-tracked via SK-XXXX machine plates.
+
+## 3. Technical Guides
+- Ultrasonic Vibrating Sifter vs. Circular Tumbler Screener: https://siftkor.com/resources/ultrasonic-vs-tumbler-fine-powder-screening/
+- Sizing a Dust-Free Bag Dump Station and Sanitary Vacuum Powder Conveyor Loop: https://siftkor.com/resources/dust-free-bag-dumping-vacuum-transfer-sizing/
+- Uncoated 316L Surface Finish and Metal-Detectable Seals in Clean Powder Equipment: https://siftkor.com/resources/316l-surface-finish-metal-detectable-seals-guide/
+
+## 4. Service, Warranty & Compliance Boundaries
+- Warranty: 12-month warranty on main stainless housings, drive frames, vibration motors, and control cabinets under normal operating conditions (excluding routine wear meshes, gaskets, and filter cartridges).
+- Response: 24-48 hour engineering response via sales@siftkor.com and WhatsApp +86 175 0399 6333 with video troubleshooting.
+- Project Documentation: EN 10204 3.1 mill certificates, Ra surface polish inspection notes, food-grade elastomer specs, and certified explosion-proof electrical components available per project specification.
+- Strict Exclusions: SIFTKOR does not supply heavy carbon-steel quarry vibrating screens, aggregate sand washers, or 100 m+ plant-wide pneumatic EPC pipeworks, and does not assert unverified whole-machine third-party certifications.
