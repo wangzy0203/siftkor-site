@@ -1,0 +1,70 @@
+{
+  "intro": [
+    "DIRECT ENGINEERING INQUIRY",
+    "Request Sizing, Sample Trial & Quote",
+    "Share your material properties, target mesh, and local power specifications. Our engineers review sizing inquiries directly and reply within 24–48 hours with matched SK- model options."
+  ],
+  "title": "Project Sizing Form",
+  "fields": [
+    [
+      "Your Name *",
+      "name",
+      "Full name"
+    ],
+    [
+      "Work Email *",
+      "email",
+      "name@company.com"
+    ],
+    [
+      "Company & Country *",
+      "company",
+      "Company name, country"
+    ],
+    [
+      "WhatsApp or Phone (Optional)",
+      "phone",
+      "+1 / +44 / +49 ..."
+    ],
+    [
+      "Equipment or Module of Interest",
+      "model",
+      ""
+    ],
+    [
+      "Powder Material, Target Mesh & Hourly Output (kg/h) *",
+      "material",
+      "Powder name, target mesh, bulk density, hourly output (kg/h)"
+    ],
+    [
+      "Local Power Grid & Contact Grade Preference",
+      "specs",
+      "Example: 316L contact, 480V 60Hz 3-phase, ceiling height 3.2 m"
+    ]
+  ],
+  "options": [
+    "Not sure yet — Recommend sizing",
+    "SK-US600 Compact Ultrasonic Sifter",
+    "SK-US1200 Multi-Deck Ultrasonic Sifter",
+    "SK-TS1200 Circular Tumbler Screener",
+    "SK-TS1800U Anti-Iron Tumbler Screener",
+    "SK-BD400 Dust-Free Bag Dump Station",
+    "SK-BD400S Integrated Bag Dump & Sifter",
+    "SK-VF300 Pneumatic Vacuum Feeder",
+    "SK-VF1500E Electric Roots Vacuum Feeder",
+    "SK-MOD3000 Closed-Loop Powder Module",
+    "SK-SP Sanitary Screens & Spares"
+  ],
+  "submit": "Prepare Sizing Inquiry",
+  "messages": [
+    "Please enter your name, a valid work email, company and country, and your powder material details to prepare the sizing brief.",
+    "Prepared Sizing Inquiry Brief",
+    "Your sizing brief is ready below. Because siftkor.com runs on static hosting, this form does not transmit entries in the background—choose one of the direct dispatch options below to send your details to our engineers.",
+    "Open in Email Client (sales@siftkor.com)",
+    "Send Directly via WhatsApp (+86 175 0399 6333)",
+    "Copy Brief to Clipboard",
+    "Sizing brief copied to clipboard.",
+    "Select and copy the prepared brief text above.",
+    "Pre-selected from your page view: {SELECTION}"
+  ]
+}

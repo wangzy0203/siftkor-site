@@ -1,0 +1,72 @@
+{
+  "intro": [
+    "MODULAR INTEGRATION",
+    "From Bag Opening to Enclosed Vacuum Feeding",
+    "Combine standard SIFTKOR stainless modules through sanitary tri-clamps and bolted flanges to contain airborne dust, eliminate manual scooping, and install cleanly inside existing cleanrooms without heavy civil works."
+  ],
+  "layouts": [
+    [
+      "Layout A · Compact Dump & Safety Sift (SK-BD400S + SK-VF300)",
+      "Manual 10–50 kg bag emptying into a direct-mounted check screener, transferred by compressed-air venturi vacuum straight to a mixer or packaging hopper."
+    ],
+    [
+      "Layout B · High-Mesh Ultrasonic Grading Loop (SK-BD400 + SK-US1200 + SK-VF300)",
+      "Negative-pressure bag opening feeding a 100–635 mesh multi-deck ultrasonic sifter with enclosed vacuum discharge into cleanroom drums or presses."
+    ],
+    [
+      "Layout C · High-Tonnage Battery & Chemical Line (SK-BD400 + SK-TS1800U + SK-VF1500E)",
+      "Dust-free charging into an anti-iron lined ultrasonic circular tumbler screener paired with an electric Roots vacuum skid for sustained batch conveying."
+    ]
+  ],
+  "cta": "Send Floor Height & Layout Sketch",
+  "matrix": {
+    "title": "Modular Configuration Matrix",
+    "columns": [
+      "Category",
+      "Standard Specification",
+      "Available Project Upgrades"
+    ],
+    "rows": [
+      [
+        "Contact Metallurgy",
+        "Uncoated AISI 304 stainless steel",
+        "Uncoated AISI 316L stainless steel; EN 10204 3.1 mill certificates"
+      ],
+      [
+        "Internal Surface Finish",
+        "Satin polish Ra <= 0.6 μm",
+        "Mirror sanitary polish Ra <= 0.4 μm; PTFE anti-iron contact lining"
+      ],
+      [
+        "Mesh Cleaning Method",
+        "Ultrasonic 35–38 kHz (US series) / Bouncing balls (TS)",
+        "Dual ultrasonic + magnetic grate; rotary brush; pneumatic air knife"
+      ],
+      [
+        "Gaskets & Flexible Sleeves",
+        "Food-grade metal-detectable blue silicone",
+        "PTFE or EPDM seals for specific solvent or temperature compatibility"
+      ],
+      [
+        "Power & Controls",
+        "380V / 50 Hz or 220V / 60 Hz local control box",
+        "220V / 415V / 480V 50/60 Hz; PLC interlocks; certified Ex electrical components"
+      ],
+      [
+        "Vacuum Conveying Drive",
+        "Compressed-air multi-stage venturi (SK-VF300)",
+        "Electric Roots vacuum pump skid (SK-VF1500E); load-cell batching"
+      ]
+    ]
+  },
+  "scope": [
+    [
+      "What SIFTKOR Focuses On (Phase 1 Core)",
+      "Clean 304/316L ultrasonic fine sifters, circular tumbler screeners, dust-free bag dump stations, sanitary vacuum powder feeders, compact skid-mounted closed loops, and matched wear parts."
+    ],
+    [
+      "Defined Project Boundaries",
+      "SIFTKOR does not supply carbon-steel quarry vibrating screens, aggregate sand washers, or long-distance 100 m+ plant-wide pneumatic EPC pipelines. Where specialized hazardous-area or plant certifications apply, SIFTKOR supplies verifiable material documentation and certified electrical components per project specification rather than blanket unverified plant claims."
+    ]
+  ]
+}

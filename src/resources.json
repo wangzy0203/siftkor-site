@@ -1,0 +1,214 @@
+{
+  "intro": [
+    "ENGINEERING RESOURCES",
+    "Equipment Catalog, Technical Guides & Sizing FAQ",
+    "Download the complete Phase 1 equipment catalog or review engineering notes covering mesh selection, ultrasonic anti-blinding, enclosed transfer sizing, and sanitary contact finishes."
+  ],
+  "catalog": [
+    "SIFTKOR Sanitary Powder Equipment Catalog v1.0 (English)",
+    "20-page ISO A4 vector PDF · 9.6 MB · Covers all ten Phase 1 models (SK-US600 to SK-SP), modular loops, material finish options, and pre-shipment video FAT.",
+    "Download v1.0 Catalog PDF (9.6 MB)"
+  ],
+  "heading": "Engineering Guides",
+  "faqTitle": "Frequently Asked Engineering Questions",
+  "faq": [
+    [
+      "When should I choose an ultrasonic fine sifter over a standard mechanical vibrating screen?",
+      "Choose a 35–38 kHz ultrasonic sifter (SK-US600 or SK-US1200) when screening dry powders finer than 100 mesh (150 microns), or when dealing with electrostatic, light, fatty, or cohesive powders that clog woven stainless wire meshes. High-frequency vibration keeps openings clear without bouncing-ball tray wear."
+    ],
+    [
+      "How does a circular tumbler screener differ from an ultrasonic vibrating sifter?",
+      "A circular tumbler screener (SK-TS1200 or SK-TS1800U) uses gentle low-acceleration 3D panning that protects fragile granules from breakage and supports up to 5 stacked decks for high-tonnage multi-fraction grading. Ultrasonic kits can also be added onto tumbler decks for fine battery or chemical powders."
+    ],
+    [
+      "Are powder-contact surfaces ever painted on SIFTKOR machines?",
+      "No. Every screen frame, bowl, dump hood, chute, vacuum hopper, and tri-clamp transfer pipe uses uncoated AISI 304 or 316L stainless steel polished down to Ra <= 0.4–0.6 μm. Matte Midnight Indigo Steel powder coating stays strictly on non-contact drive bases, support frames, and control enclosures."
+    ],
+    [
+      "What anti-iron options are available for lithium-ion battery powders?",
+      "For graphite anode, LFP, and ternary cathode precursors, SIFTKOR offers internal PTFE or polymer contact linings paired with removable sanitary magnetic grate bars on SK-TS1800U and SK-US1200 units to help curb magnetic contamination."
+    ],
+    [
+      "Should I choose a pneumatic venturi vacuum feeder or an electric Roots-blower model?",
+      "Select the pneumatic venturi SK-VF300 for compact batch transfer, cleanrooms with clean oil-free compressed air, and frequent tool-free washdowns. Choose the electric Roots-blower SK-VF1500E for sustained higher-throughput batching where continuous compressed-air draw would raise utility costs."
+    ],
+    [
+      "Can SIFTKOR run a test with my powder before I finalize screen mesh and model size?",
+      "Yes. Send representative dry powder specifications—or arrange a dry sample trial—so our engineers can verify target mesh cut, throughput behavior, and deck sizing before crating, documented by recorded video inspection."
+    ],
+    [
+      "Can machines be wired for my plant's local voltage and frequency?",
+      "Yes. Control cabinets, vibration motors, ultrasonic generators, and Roots vacuum skids are built to match 220V, 380V, 415V, or 480V at 50 Hz or 60 Hz per destination plant grid specifications."
+    ],
+    [
+      "How do I reorder matched replacement screens, gaskets, and filter cartridges?",
+      "Every machine includes a laser-etched model and serial plate (SK-XXXX). Quote your serial number to order pre-tensioned 316L screen frames, ultrasonic resonators, food-grade blue detectable silicone gaskets, or PTFE / sintered 316L filter cartridges via air courier or sea consolidation."
+    ]
+  ],
+  "articles": [
+    {
+      "tag": "SCREENING ENGINEERING",
+      "date": "2026-12-24",
+      "time": "5 min read",
+      "title": "Ultrasonic Vibrating Sifter vs. Circular Tumbler Screener: How to Choose for Fine Powders",
+      "intro": "When screening dry powders finer than 100 mesh (150 microns), mechanical vibration alone often struggles with mesh blinding, static clumping, or granule breakage. Choosing between an ultrasonic vibrating sifter and a circular tumbler screener depends on four practical variables: target mesh cut, particle fragility, required hourly throughput, and magnetic contamination sensitivity.",
+      "sections": [
+        {
+          "title": "Where 35–38 kHz Ultrasonic Sifters Perform Best",
+          "body": [
+            "An ultrasonic vibrating sifter transmits low-amplitude, 35–38 kHz mechanical energy directly into a tensioned 316L stainless wire mesh. That high-frequency excitation lowers surface friction between fine particles and wire openings, allowing light, static-prone, or sticky powders to pass cleanly down to 635 mesh without relying on mechanical bouncing balls.",
+            "For compact pharmaceutical check-screening or pilot batches, the single-deck SK-US600 fits cleanly beneath bag dump outlets or above packaging hoppers with internal polish down to Ra <= 0.4 μm. For continuous industrial separation across 1 to 3 decks, the SK-US1200 covers 1,000 to 1,500 mm effective diameters while keeping all powder-contact parts bare 304 or 316L stainless steel."
+          ]
+        },
+        {
+          "title": "When a Circular Tumbler Screener Is the Better Fit",
+          "body": [
+            "A circular tumbler screener moves powder in a slow, adjustable three-dimensional panning path rather than high-G vertical vibration. Because acceleration stays low, brittle pharmaceutical granules, milk powders, resin beads, and crystalline food ingredients travel across the full screen spiral with minimal attrition.",
+            "Tumbler screeners also scale smoothly to multiple decks and larger diameters. The SK-TS1200 handles 2 to 4 decks across 1,000–1,500 mm diameters for precise multi-fraction grading. For high-tonnage lithium-ion battery precursors such as graphite anode or LFP cathode powder, the 1,600–2,000 mm SK-TS1800U combines up to 5 tumbler decks with 35–38 kHz ultrasonic rings and optional PTFE anti-iron lining plus sanitary magnetic grate bars."
+          ]
+        },
+        {
+          "title": "Side-by-Side Selection Criteria",
+          "body": [
+            {
+              "columns": [
+                "Criterion",
+                "Ultrasonic Fine Sifter (SK-US600 / SK-US1200)",
+                "Circular Tumbler Screener (SK-TS1200 / SK-TS1800U)"
+              ],
+              "rows": [
+                [
+                  "Best Mesh Window",
+                  "100–635 mesh cohesive, static, or light fine powders",
+                  "20–500 mesh multi-fraction grading (up to 635 mesh with ultrasonic)"
+                ],
+                [
+                  "Particle Protection",
+                  "Moderate vibration suited to durable fine powders",
+                  "Gentle low-G 3D panning suited to fragile granules and crystals"
+                ],
+                [
+                  "Typical Deck Count",
+                  "1–3 decks (compact height)",
+                  "1–5 decks (high separation precision per pass)"
+                ],
+                [
+                  "Mesh Cleaning",
+                  "35–38 kHz resonant ring (no ball wear)",
+                  "Bouncing balls, rotary brush, air knife, or ultrasonic upgrade"
+                ],
+                [
+                  "Anti-Iron Battery Option",
+                  "Available on SK-US1200 per spec",
+                  "Dedicated PTFE lining & magnetic grates on SK-TS1800U"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Confirming Sizing Before Fabrication",
+          "body": [
+            "Published diameter ranges provide a reliable starting point, but actual throughput varies strongly with bulk density, moisture, and near-size particle share. Sending your powder data—or scheduling a factory sample screening trial with recorded video FAT—lets engineers confirm deck count, mesh tension, and clean-out layout before fabrication begins."
+          ]
+        }
+      ],
+      "actions": [
+        "Compare SK-US1200 and SK-TS1800U specifications",
+        "/products/",
+        "Request a sample trial",
+        "/contact/?model=SK-US1200"
+      ]
+    },
+    {
+      "tag": "ENCLOSED TRANSFER",
+      "date": "2026-12-24",
+      "time": "5 min read",
+      "title": "Sizing a Dust-Free Bag Dump Station and Sanitary Vacuum Powder Conveyor Loop",
+      "intro": "Manual emptying of 10 to 50 kg bags is one of the largest sources of airborne dust, product loss, and operator exposure in food, pharmaceutical, and fine chemical plants. Pairing a negative-pressure bag dump station with a sanitary vacuum powder conveyor creates a compact enclosed loop that connects directly to mixers, tablet presses, or packaging lines.",
+      "sections": [
+        {
+          "title": "Step 1: Match the Bag Dump Hood to Your Process Goal",
+          "body": [
+            "Start by deciding whether operators only need dust capture during unloading, or whether foreign-body safety screening must happen in the same footprint.",
+            "If material feeds straight into a downstream screener or hopper, the standard SK-BD400 uses a sloped 304/316L flip-lid hood, removable stainless safety grate, and integral pulse-jet filter cartridges to draw fugitive dust inward and return captured powder back into the batch. Where ceiling height is tight and bag strings, paper scraps, or soft lumps must be caught immediately, the SK-BD400S couples a bottom-mounted 316L check sifter directly beneath the dumping hood inside a single skid frame."
+          ]
+        },
+        {
+          "title": "Step 2: Choose Pneumatic Venturi vs. Electric Roots Vacuum Drive",
+          "body": [
+            "Vacuum conveying drive selection comes down to batch rate, conveying run length, compressed-air capacity, and washdown frequency:",
+            [
+              "Pneumatic Venturi Drive (SK-VF300)",
+              "Powered by 0.5–0.6 MPa clean oil-free plant compressed air with no rotating impellers in the vacuum head. Compact, quiet, and fast to disassemble via tool-free tri-clamps—well suited for cleanroom tablet presses, capsule fillers, and short-to-medium batch top-ups."
+            ],
+            [
+              "Electric Roots-Blower Drive (SK-VF1500E)",
+              "Separates an electric vacuum pump skid on the plant floor from the overhead 316L receiving hopper. Delivers higher sustained conveying rates with lower ongoing energy draw when compressed-air capacity is limited."
+            ]
+          ]
+        },
+        {
+          "title": "Step 3: Plan Interfaces, Filters, and Ceiling Height",
+          "body": [
+            "Keep conveying lines short, minimize sharp elbow turns, and match filter media to particle fineness—either pleated PTFE cartridges or washable sintered 316L stainless filters with automatic reverse-pulse blowback. For buyers who want pre-matched flanges, interlocked local controls, and pre-shipment full-loop testing without managing multiple vendors, the SK-MOD3000 integrates dumping, screening, and vacuum feeding onto compact flange-ready skids.",
+            "Note that SIFTKOR focuses on compact in-plant modular transfer units rather than multi-building 100 m+ plant-wide pneumatic EPC pipelines."
+          ]
+        },
+        {
+          "title": "Sizing Inputs to Prepare",
+          "body": [
+            "Before requesting a quotation, note five details: powder name and bulk density, bag emptying rate (bags per hour), horizontal distance and vertical lift to the receiving inlet, available compressed air and local electrical voltage (220V–480V, 50/60 Hz), and ceiling clearance above the receiving hopper."
+          ]
+        }
+      ],
+      "actions": [
+        "Explore SK-MOD3000 Closed-Loop Module",
+        "/products/sk-mod3000/",
+        "Send Layout Sizing Details",
+        "/contact/?system=closed-loop-module"
+      ]
+    },
+    {
+      "tag": "SANITARY DESIGN",
+      "date": "2026-12-24",
+      "time": "4 min read",
+      "title": "Uncoated 316L Surface Finish and Metal-Detectable Seals in Clean Powder Equipment",
+      "intro": "In food, pharmaceutical, and battery powder processing, equipment reliability is judged as much by cleanability and contamination control as by screening rate. Three physical design choices—contact metallurgy, internal weld roughness, and detectable elastomers—prevent costly batch recalls and slow recipe changeovers.",
+      "sections": [
+        {
+          "title": "Why Contact Paths Must Stay Uncoated AISI 304 or 316L",
+          "body": [
+            "Paint flakes, epoxy coatings, and carbon-steel mill scale have no place inside a fine-powder contact chamber. On every SIFTKOR machine, screen decks, bowls, dump hoods, hoppers, spouts, and tri-clamp transfer pipes remain bare AISI 304 or 316L stainless steel. AISI 304 covers most dry food ingredients and neutral powders, while AISI 316L adds molybdenum for higher corrosion resistance against acidic seasonings, active pharmaceutical ingredients, and aggressive wet-washdown sanitizers.",
+            "Structural matte RAL 5022 Midnight Indigo Steel powder coating stays strictly isolated to non-contact drive bases, outer stands, dust-collector cabinets, and control boxes."
+          ]
+        },
+        {
+          "title": "Understanding Ra <= 0.4–0.6 μm Internal Polish",
+          "body": [
+            "Surface roughness (Ra) measures microscopic peaks and valleys left on stainless steel after forming and welding. Rough welds trap fine hygroscopic powders, harbor cross-batch residue, and slow down washdown drying. Finishing internal contact surfaces and rounded weld seams to Ra <= 0.6 μm satin polish—or Ra <= 0.4 μm mirror sanitary polish on pharmaceutical units like SK-US600—helps powder glide freely and speeds up visual swab inspection between runs.",
+            "Where formal heat-number traceability is required for plant quality files, EN 10204 3.1 stainless mill certificates can be supplied per project order."
+          ]
+        },
+        {
+          "title": "The Role of Food-Grade Blue Metal-Detectable Silicone",
+          "body": [
+            "Perimeter screen gaskets, deck U-seals, flexible connectors, and clamp grips are routine wear items. Using RAL 5002 blue metal-detectable food-grade silicone gives quality teams two layers of defense: high visual contrast against white, cream, or metallic powders during routine washdown checks, and detectable elastomer formulation compatible with downstream inline metal-detection checks."
+          ]
+        },
+        {
+          "title": "Practical Maintenance Habits for Long Seal and Mesh Life",
+          "body": [
+            "Inspect silicone gaskets for compression set during every tool-free clamp disassembly, avoid harsh abrasive pads on polished 316L walls, and stock one matched spare gasket set plus pre-tensioned 316L screen frames (SK-SP) keyed to your machine's laser-etched SK- serial number."
+          ]
+        }
+      ],
+      "actions": [
+        "View SK-SP Sanitary Spares & Seals",
+        "/products/sk-sp/",
+        "Review SIFTKOR Manufacturing Standards",
+        "/about/"
+      ]
+    }
+  ]
+}

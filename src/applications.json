@@ -1,0 +1,107 @@
+{
+  "intro": [
+    "CLEAN-POWDER VERTICALS",
+    "Matched Equipment for Controlled Powder Lines",
+    "Every powder behaves differently under vibration, humidity, and static charge. Review how SIFTKOR pairs uncoated 304/316L screening and enclosed vacuum transfer across four core industrial sectors."
+  ],
+  "sections": [
+    {
+      "title": "Food Ingredients & Pharmaceutical Powder Lines",
+      "lead": "Cleanable stainless contact geometry, blue metal-detectable elastomers, and enclosed dust-free transfer help food and pharmaceutical processors protect batch purity while cutting changeover downtime between recipes.",
+      "industries": [
+        [
+          "Food & Nutraceutical Processing",
+          "Check-screen flour, starch, milk powder, cocoa, protein blends, and fine spices directly after bag opening to capture paper fibers, lumps, and foreign debris. Tool-free toggle clamps and blue silicone seals simplify wet or dry cleaning between flavor runs."
+        ],
+        [
+          "Pharmaceutical Excipients & Granules",
+          "Separate fine active ingredients and cohesive excipients on 100–400 mesh ultrasonic decks or low-impact circular tumbler frames with internal polish down to Ra <= 0.4 μm. Enclosed venturi vacuum feeders charge tablet presses and capsule fillers with minimal airborne dust."
+        ]
+      ],
+      "pairings": {
+        "title": "Typical Food & Pharma Line Pairings",
+        "columns": [
+          "Application",
+          "Recommended Models",
+          "Key Process Benefit"
+        ],
+        "rows": [
+          [
+            "Bag Opening & Foreign-Body Safety Sifting",
+            "SK-BD400S + SK-SP",
+            "Captures airborne dust and screens out bag strings in one compact frame"
+          ],
+          [
+            "Fine Spice, Starch & Protein De-Lumping",
+            "SK-US1200",
+            "35–38 kHz ultrasonic screen prevents fat or static blinding"
+          ],
+          [
+            "Fragile Pharmaceutical Granule Grading",
+            "SK-TS1200",
+            "Low-G 3D tumbling separates 2–4 fractions without crushing granules"
+          ],
+          [
+            "Cleanroom Tablet Press / Mixer Feeding",
+            "SK-VF300 + SK-US600",
+            "Tool-free 316L disassembly and enclosed vacuum transfer"
+          ]
+        ]
+      },
+      "photos": [
+        "Compact sanitary sifter mounted inside a clean production enclosure",
+        "Cleanroom operator loading powder via sanitary vacuum pickup wand",
+        "Enclosed stainless vacuum transfer loop on smooth cleanroom flooring"
+      ]
+    },
+    {
+      "title": "Lithium Battery Materials & Fine Specialty Chemicals",
+      "lead": "Ultra-fine conductive, electrostatic, and abrasive chemical powders quickly blind standard vibrating screens and generate heavy airborne dust. SIFTKOR pairs high-frequency ultrasonic screening with anti-iron options and closed vacuum conveying to keep throughput steady.",
+      "industries": [
+        [
+          "Lithium-Ion Battery Cathode & Anode Powders",
+          "Grade graphite, LFP, and ternary precursors across 200–635 mesh without mechanical ball-tray wear. Optional internal PTFE lining and sanitary magnetic grate bars help curb ferrous contamination on high-capacity SK-TS1800U and SK-US1200 decks."
+        ],
+        [
+          "Fine Specialty Chemicals, Coatings & Pigments",
+          "Empty bagged additives inside negative-pressure SK-BD400 hoods and convey fine resins, silica, or metal powders through sealed SK-VF1500E vacuum loops directly into mixers or reactors, reducing operator exposure and product loss."
+        ]
+      ],
+      "pairings": {
+        "title": "Typical Battery & Fine Chemical Pairings",
+        "columns": [
+          "Application",
+          "Recommended Models",
+          "Key Process Benefit"
+        ],
+        "rows": [
+          [
+            "High-Tonnage Graphite / LFP Precision Grading",
+            "SK-TS1800U",
+            "High-area ultrasonic tumbler with anti-iron magnetic & lined options"
+          ],
+          [
+            "Sub-100 Micron Static-Prone Powder Sifting",
+            "SK-US1200",
+            "Continuous ultrasonic anti-blinding across 100–635 mesh"
+          ],
+          [
+            "High-Flow Sealed Reactor / Mixer Charging",
+            "SK-VF1500E + SK-BD400",
+            "Electric Roots vacuum skid paired with pulse-jet dust capture"
+          ],
+          [
+            "Compact Multi-Step Powder Handling Skid",
+            "SK-MOD3000",
+            "Pre-matched flanges for dump, check-screen, and enclosed transfer"
+          ]
+        ]
+      },
+      "photos": [
+        "High-capacity circular tumbler screeners on industrial production floor",
+        "Electric Roots vacuum pump skid paired with 316L powder receiver",
+        "Twin stainless hoppers connected by enclosed sanitary conveying piping"
+      ]
+    }
+  ]
+}

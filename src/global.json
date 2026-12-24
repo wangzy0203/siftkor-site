@@ -1,0 +1,241 @@
+{
+  "origin": "https://siftkor.com",
+  "brand": "SIFTKOR",
+  "legal": "SIFTKOR Industrial Equipment",
+  "slogan": "Sanitary Powder Screening and Enclosed Transfer Systems.",
+  "nav": [
+    [
+      "Products",
+      "/products/"
+    ],
+    [
+      "Systems",
+      "/systems/"
+    ],
+    [
+      "Applications",
+      "/applications/"
+    ],
+    [
+      "Manufacturing",
+      "/about/"
+    ],
+    [
+      "Resources",
+      "/resources/"
+    ],
+    [
+      "Contact",
+      "/contact/"
+    ]
+  ],
+  "quote": "Request Quote",
+  "wa": "WhatsApp",
+  "greeting": "Hello SIFTKOR, I would like sizing guidance for sanitary powder screening or enclosed transfer equipment.",
+  "inquiry": "Inquiry",
+  "contact": [
+    [
+      "Website",
+      "siftkor.com"
+    ],
+    [
+      "Email",
+      "sales@siftkor.com"
+    ],
+    [
+      "WhatsApp / Direct Phone",
+      "+86 175 0399 6333"
+    ],
+    [
+      "Factory & Engineering Base",
+      "Zhengzhou / Xinxiang, Henan, China"
+    ]
+  ],
+  "footer": [
+    [
+      "Equipment",
+      [
+        [
+          "Ultrasonic Fine Sifters",
+          "/products/#ultrasonic"
+        ],
+        [
+          "Circular Tumbler Screeners",
+          "/products/#tumbler"
+        ],
+        [
+          "Dust-Free Bag Dump Stations",
+          "/products/#bag-dump"
+        ],
+        [
+          "Sanitary Vacuum Feeders",
+          "/products/#vacuum"
+        ],
+        [
+          "Closed-Loop Modules",
+          "/products/sk-mod3000/"
+        ],
+        [
+          "Sanitary Spares (SK-SP)",
+          "/products/sk-sp/"
+        ]
+      ]
+    ],
+    [
+      "Engineering",
+      [
+        [
+          "Modular Systems",
+          "/systems/"
+        ],
+        [
+          "Industry Applications",
+          "/applications/"
+        ],
+        [
+          "Manufacturing & Video FAT",
+          "/about/"
+        ],
+        [
+          "Technical Library & FAQ",
+          "/resources/"
+        ],
+        [
+          "Download v1.0 Catalog (PDF)",
+          "/downloads/SIFTKOR-Catalog-v1.0-EN.pdf"
+        ]
+      ]
+    ],
+    [
+      "Legal & Direct",
+      [
+        [
+          "Contact & Sizing",
+          "/contact/"
+        ],
+        [
+          "Privacy Policy",
+          "/privacy/"
+        ],
+        [
+          "Terms of Use",
+          "/terms/"
+        ],
+        [
+          "XML Sitemap",
+          "/sitemap.xml"
+        ]
+      ]
+    ]
+  ],
+  "copyright": "SIFTKOR Industrial Equipment. All rights reserved.",
+  "ui": {
+    "Skip Link": "Skip to main content",
+    "Brand Home ARIA Label": "SIFTKOR home",
+    "Primary Navigation ARIA Label": "Primary navigation",
+    "Breadcrumb Navigation ARIA Label": "Breadcrumb",
+    "Breadcrumb Home Label": "Home",
+    "Secondary Anchor Navigation ARIA Label": "Manufacturing sections",
+    "Persistent Desktop Dock ARIA Label": "Direct contact shortcuts",
+    "Mobile Sticky Bar ARIA Label": "Mobile contact bar",
+    "Mobile Menu Open ARIA Label": "Open navigation menu",
+    "Mobile Menu Close ARIA Label": "Close navigation menu",
+    "Footer Navigation ARIA Label": "Footer navigation",
+    "Product Filter Tablist ARIA Label": "Filter equipment by module",
+    "Product Filter Status Announcement": "Showing {count} equipment models",
+    "Card Primary Link": "View Specifications",
+    "Card Secondary Link": "Quick Quote",
+    "Specification Table Heading": "Technical Specifications",
+    "Engineering Features Heading": "Engineering Features",
+    "Spare Categories Heading": "Matched Consumables & Spares",
+    "Typical Applications Heading": "Typical Applications",
+    "Photo Gallery Heading": "Equipment Details & Installation Views",
+    "Photo Lightbox Open ARIA Label": "Enlarge equipment view",
+    "Photo Lightbox Close ARIA Label": "Close enlarged view",
+    "Product Detail WhatsApp Contextual Greeting Template": "Hello SIFTKOR, I would like a sizing quote for {MODEL}.",
+    "System Contextual WhatsApp Greeting Template": "Hello SIFTKOR, I would like layout guidance for a SIFTKOR closed-loop powder handling system.",
+    "Application Contextual WhatsApp Greeting Template": "Hello SIFTKOR, I would like equipment recommendations for {SECTOR}.",
+    "Application Card Inquiry Link": "Request Sizing for This Sector",
+    "Validation Error Message (missing required fields or invalid work email)": "Please enter your name, a valid work email, company and country, and your powder material details to prepare the sizing brief.",
+    "Prepared Brief Panel Heading": "Prepared Sizing Inquiry Brief",
+    "Prepared Brief Honest Static-Host Note": "Your sizing brief is ready below. Because siftkor.com runs on static hosting, this form does not transmit entries in the background—choose one of the direct dispatch options below to send your details to our engineers.",
+    "Action Button 1 (Mailto)": "Open in Email Client (sales@siftkor.com)",
+    "Action Button 2 (WhatsApp)": "Send Directly via WhatsApp (+86 175 0399 6333)",
+    "Action Button 3 (Copy)": "Copy Brief to Clipboard",
+    "Copy Success Feedback": "Sizing brief copied to clipboard.",
+    "Copy Fallback Feedback": "Select and copy the prepared brief text above.",
+    "Form Pre-Fill Banner (when arriving with `?model=` or `?system=`)": "Pre-selected from your page view: {SELECTION}",
+    "Name placeholder": "Full name",
+    "Email placeholder": "name@company.com",
+    "Company placeholder": "Company name, country",
+    "Phone placeholder": "+1 / +44 / +49 ...",
+    "Material placeholder": "Powder name, target mesh, bulk density, hourly output (kg/h)",
+    "Specs placeholder": "Example: 316L contact, 480V 60Hz 3-phase, ceiling height 3.2 m",
+    "Back to Resources Link": "Back to Technical Library",
+    "Read Guide Link": "Read Engineering Guide",
+    "QR Caption 1": "Visit siftkor.com",
+    "QR Caption 2": "WhatsApp Direct",
+    "Direct Email Link Label": "sales@siftkor.com",
+    "Direct WhatsApp Link Label": "+86 175 0399 6333"
+  },
+  "notFound": [
+    "Page Not Found",
+    "The page you requested has moved or does not exist on siftkor.com. Return to the main equipment lineup or download the Phase 1 catalog below.",
+    [
+      [
+        "Back to Home",
+        "/"
+      ],
+      [
+        "Browse All 10 Models",
+        "/products/"
+      ],
+      [
+        "Request Sizing",
+        "/contact/"
+      ]
+    ]
+  ],
+  "policies": [
+    [
+      "Privacy Policy",
+      "Effective: December 2026",
+      [
+        [
+          "Information You Share",
+          "When you contact SIFTKOR via email (sales@siftkor.com), WhatsApp (+86 175 0399 6333), or the sizing inquiry form, you may share your name, business email, phone number, company details, and powder application parameters. We use this information solely to prepare technical sizing proposals, coordinate sample screening trials, and provide post-sale spare parts support."
+        ],
+        [
+          "Analytics & Session Diagnostics",
+          "On the live production domain (siftkor.com), SIFTKOR may use Google Analytics 4 and Microsoft Clarity to understand aggregated page visits, navigation flow, and catalog downloads. All sizing form inputs, selectors, and text fields carry masking attributes (data-clarity-mask=\"true\") so entered business contact details are not recorded in session diagnostics, and custom click events never transmit raw email addresses or phone numbers."
+        ],
+        [
+          "Data Sharing & Retention",
+          "We do not sell or rent buyer contact records to third-party brokers. Project specifications are shared only with authorized engineering and logistics personnel involved in quoting, factory trial screening, or export delivery."
+        ],
+        [
+          "Access & Deletion Requests",
+          "To request a copy, correction, or deletion of business correspondence held by SIFTKOR, email sales@siftkor.com."
+        ]
+      ]
+    ],
+    [
+      "Terms of Use",
+      "Effective: December 2026",
+      [
+        [
+          "Technical Reference Scope",
+          "Equipment dimensions, mesh ranges, motor power ranges, and layout examples published on siftkor.com and inside the SIFTKOR v1.0 catalog serve as general engineering guidance. Final throughput, contact metallurgy, electrical voltage, and optional documentation are confirmed in each project's formal written quotation and technical agreement."
+        ],
+        [
+          "Intellectual Property",
+          "The SIFTKOR wordmark, SK- equipment designations, catalog documents, and visual assets published on this website belong to SIFTKOR Industrial Equipment and may not be republished by third parties for competing commercial listings without written permission."
+        ],
+        [
+          "External Messaging Links",
+          "Direct WhatsApp links and mailto shortcuts open third-party messaging or email applications operated outside siftkor.com."
+        ]
+      ]
+    ]
+  ]
+}

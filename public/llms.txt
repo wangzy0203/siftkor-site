@@ -1,0 +1,31 @@
+# SIFTKOR
+
+> Sanitary Powder Screening and Enclosed Transfer Systems.
+
+SIFTKOR supplies modular AISI 304 and 316L stainless steel fine-powder screening, dust-free bag dumping, and enclosed vacuum transfer equipment from the Zhengzhou / Xinxiang, Henan, China precision equipment cluster. All product-contact paths stay uncoated stainless steel (Ra <= 0.4-0.6 um) paired with matte RAL 5022 Midnight Indigo Steel non-contact frames and RAL 5002 food-grade metal-detectable blue silicone seals. Every unit ships skid-mounted after recorded pre-shipment video FAT.
+
+## Core Equipment Pages
+- [Products Hub](https://siftkor.com/products/): Full Phase 1 lineup of ten clean-powder models and quick-selection matrix.
+- [SK-US600 Compact 316L Ultrasonic Fine Sifter](https://siftkor.com/products/sk-us600/): 600 mm single-deck 316L ultrasonic sifter (Ra <= 0.4 um, 35-38 kHz) for pharma and fine powders.
+- [SK-US1200 Industrial Multi-Deck Ultrasonic Fine Sifter](https://siftkor.com/products/sk-us1200/): 1,000-1,500 mm 1-3 deck ultrasonic sifter for 100-635 mesh cohesive dry powders.
+- [SK-TS1200 Sanitary Circular Tumbler Screener](https://siftkor.com/products/sk-ts1200/): 1,000-1,500 mm 2-4 deck low-G 3D circular tumbler screener for fragile food, pharma, and chemical granules.
+- [SK-TS1800U High-Capacity Anti-Iron Tumbler Screener](https://siftkor.com/products/sk-ts1800u/): 1,600-2,000 mm 1-5 deck ultrasonic tumbler screener with optional PTFE lining and magnetic anti-iron bars for lithium battery powders.
+- [SK-BD400 Negative-Pressure Dust-Free Bag Dump Station](https://siftkor.com/products/sk-bd400/): 304/316L flip-lid bag dump station with integral pulse-jet cartridge dust collector and safety grate.
+- [SK-BD400S Integrated Bag Dump & Check-Sifter Station](https://siftkor.com/products/sk-bd400s/): Single-frame dust-free bag dump hood coupled directly over a bottom 316L check screener.
+- [SK-VF300 Pneumatic Venturi Vacuum Powder Feeder](https://siftkor.com/products/sk-vf300/): Compressed-air multi-stage venturi 316L vacuum conveyor with tool-free tri-clamps and automatic reverse-pulse PTFE/316L filters.
+- [SK-VF1500E Electric Roots-Blower Vacuum Feeder](https://siftkor.com/products/sk-vf1500e/): Higher-throughput electric Roots vacuum pump skid paired with a 316L receiving hopper and PLC control.
+- [SK-MOD3000 Compact Closed-Loop Powder Module](https://siftkor.com/products/sk-mod3000/): Pre-aligned skid combining dust-free bag dumping, fine screening, and enclosed vacuum transfer.
+- [SK-SP Quick-Clamp Screens, Ultrasonic Kits & Seals](https://siftkor.com/products/sk-sp/): Serial-tracked replacement 316L screen frames, ultrasonic resonators, blue detectable silicone seals, and PTFE filter cartridges.
+
+## Engineering, Systems & Resources
+- [Modular Closed-Loop Systems](https://siftkor.com/systems/): Flange-coupled layouts, sanitary configuration options, and defined Phase 1 scope boundaries.
+- [Industry Applications](https://siftkor.com/applications/): Equipment pairings for food ingredients, pharmaceuticals, lithium battery materials, and fine specialty chemicals.
+- [Manufacturing, Verification & Support](https://siftkor.com/about/): Six-stage fabrication process, five-step QA and video FAT, export crating, 12-month core warranty, and serial-tracked spares.
+- [Technical Library & FAQ](https://siftkor.com/resources/): Engineering guides, sizing FAQ, and direct download of the 20-page v1.0 English catalog PDF (9.6 MB).
+- [v1.0 English Equipment Catalog (PDF)](https://siftkor.com/downloads/SIFTKOR-Catalog-v1.0-EN.pdf): Complete 20-page Phase 1 catalog.
+- [Contact & Sizing Inquiry](https://siftkor.com/contact/): Email sales@siftkor.com or WhatsApp +86 175 0399 6333.
+
+## Defined Scope & Compliance Boundaries
+- Focus: Clean 304/316L modular fine screening, dust-free bag dumping, sanitary vacuum feeding, and compact skids.
+- Exclusions: No carbon-steel mining or quarry coarse vibrating screens, no sand washers, and no 100 m+ plant-wide pneumatic EPC pipelines.
+- Documentation: Provides verifiable EN 10204 3.1 mill certificates, Ra surface checks, FDA-grade elastomer specifications, and certified explosion-proof electrical components per project specification rather than unverified blanket plant certification claims.

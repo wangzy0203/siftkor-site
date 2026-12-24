@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://siftkor.com/sitemap.xml

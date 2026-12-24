@@ -1,0 +1,1060 @@
+{
+  "intro": [
+    "PHASE 1 EQUIPMENT MATRIX",
+    "Sanitary Powder Screening & Enclosed Transfer Equipment",
+    "Ten modular stainless models covering 100–635 mesh ultrasonic fine screening, gentle circular tumbler grading, negative-pressure bag dumping, enclosed vacuum transfer, and serial-tracked consumables."
+  ],
+  "tabs": [
+    [
+      "All Models (10)"
+    ],
+    [
+      "Ultrasonic Sifters",
+      "#ultrasonic"
+    ],
+    [
+      "Tumbler Screeners",
+      "#tumbler"
+    ],
+    [
+      "Bag Dump Stations",
+      "#bag-dump"
+    ],
+    [
+      "Vacuum & Closed-Loop",
+      "#vacuum"
+    ],
+    [
+      "Spares & Consumables",
+      "#spares"
+    ]
+  ],
+  "products": [
+    {
+      "module": "MODULE 01 · ULTRASONIC SCREENING",
+      "code": "SK-US600",
+      "name": "Compact 316L Sanitary Ultrasonic Fine Sifter",
+      "summary": "Built for pharmaceutical, pilot-plant, and tight-footprint food lines requiring rapid screen changes and cleanable contact geometry. A 600 mm uncoated 316L chamber pairs with a 35–38 kHz ultrasonic system to keep fine woven meshes clear at low noise and low headroom.",
+      "group": 1,
+      "metrics": [
+        [
+          "Diameter",
+          "600 mm"
+        ],
+        [
+          "Ultrasonic Freq.",
+          "35–38 kHz"
+        ],
+        [
+          "Surface Finish",
+          "Ra <= 0.4 μm"
+        ],
+        [
+          "Decks",
+          "1 Deck"
+        ]
+      ],
+      "features": [
+        "Straight-through compact chassis fits directly beneath bag dump chutes or above packaging hoppers.",
+        "Tool-free toggle clamps with food-grade blue grips speed up disassembly for wet washdown.",
+        "External ultrasonic generator and converter prevent fine-mesh blinding without silicone bouncing balls."
+      ],
+      "specs": {
+        "title": "Technical Specifications — Reference Range",
+        "rows": [
+          [
+            "Model Series",
+            "SK-US600"
+          ],
+          [
+            "Effective Screen Diameter",
+            "600 mm"
+          ],
+          [
+            "Number of Decks",
+            "1 deck (check screening / safety sifting)"
+          ],
+          [
+            "Ultrasonic Frequency",
+            "35–38 kHz resonant excitation"
+          ],
+          [
+            "Separation Mesh Range",
+            "100–635 mesh (fine & cohesive dry powders)"
+          ],
+          [
+            "Product-Contact Material",
+            "Uncoated AISI 316L stainless steel (304 optional)"
+          ],
+          [
+            "Internal Surface Finish",
+            "Ra <= 0.4 μm sanitary mirror / satin polish"
+          ],
+          [
+            "Gaskets & Seals",
+            "Food-grade metal-detectable blue silicone"
+          ],
+          [
+            "Power Supply",
+            "220V–480V, 50/60 Hz (configured to local grid)"
+          ],
+          [
+            "Optional Upgrades",
+            "Mobile caster stand; EN 10204 3.1 mill docs; Ex electricals"
+          ]
+        ]
+      },
+      "note": "Throughput varies by powder density, moisture, and mesh opening. Sample screening tests are available prior to final quote.",
+      "applications": "Pharmaceutical APIs and excipients, nutraceutical blends, fine seasoning powders, small-batch specialty chemicals.",
+      "photos": [
+        [
+          "m01-02",
+          "Sanitary discharge flange and quick-clamp detail"
+        ],
+        [
+          "m01-03",
+          "Blue detectable deck gasket and toggle clamp"
+        ],
+        [
+          "m01-08",
+          "Inline cleanroom installation under feed chute"
+        ]
+      ]
+    },
+    {
+      "module": "MODULE 01 · ULTRASONIC SCREENING",
+      "code": "SK-US1200",
+      "name": "Industrial Multi-Deck Ultrasonic Fine Sifter",
+      "summary": "Designed for continuous high-mesh separation of cohesive, static-prone, or light fine powders. High-frequency ultrasonic energy keeps 100 to 635 mesh stainless screens clear without mechanical ball-tray wear.",
+      "group": 1,
+      "metrics": [
+        [
+          "Diameter",
+          "1,000–1,500 mm"
+        ],
+        [
+          "Ultrasonic Freq.",
+          "35–38 kHz"
+        ],
+        [
+          "Mesh Range",
+          "100–635 Mesh"
+        ],
+        [
+          "Screen Decks",
+          "1–3 Decks"
+        ]
+      ],
+      "features": [
+        "Anti-blinding ultrasonic ring reduces mesh clogging on sub-100 micron powders.",
+        "Tool-free quick-release clamps allow rapid screen swaps and washdown access.",
+        "Uncoated 316L contact chamber isolated above a matte Midnight Indigo Steel drive base."
+      ],
+      "specs": {
+        "title": "Technical Specifications — Reference Range",
+        "rows": [
+          [
+            "Model Series",
+            "SK-US1200"
+          ],
+          [
+            "Effective Screen Diameter",
+            "1,000–1,500 mm"
+          ],
+          [
+            "Number of Decks",
+            "1–3 decks (2–4 fractions)"
+          ],
+          [
+            "Ultrasonic Frequency",
+            "35–38 kHz resonant excitation"
+          ],
+          [
+            "Separation Mesh Range",
+            "100–635 mesh (fine & ultra-fine dry powders)"
+          ],
+          [
+            "Product-Contact Material",
+            "Uncoated AISI 304 / 316L stainless steel"
+          ],
+          [
+            "Internal Surface Finish",
+            "Ra <= 0.4–0.6 μm sanitary polish"
+          ],
+          [
+            "Gaskets & Seals",
+            "Food-grade metal-detectable blue silicone"
+          ],
+          [
+            "Power Supply",
+            "220V–480V, 50/60 Hz (configured to local grid)"
+          ],
+          [
+            "Optional Upgrades",
+            "EN 10204 3.1 mill docs; explosion-proof electricals"
+          ]
+        ]
+      },
+      "note": "Throughput varies by bulk density, moisture, and target mesh size. Sample material screening trials are available before final sizing.",
+      "applications": "Lithium battery precursors, pharmaceutical excipients, food starches and spices, fine specialty chemicals.",
+      "photos": [
+        [
+          "m02-02",
+          "Tool-free toggle clamp and sanitary blue handle"
+        ],
+        [
+          "m02-03",
+          "316L woven wire screen and perimeter silicone seal"
+        ],
+        [
+          "m02-06",
+          "Multi-deck unit positioned on plant floor"
+        ]
+      ]
+    },
+    {
+      "module": "MODULE 02 · TUMBLER SCREENING",
+      "code": "SK-TS1200",
+      "name": "Multi-Deck Sanitary Circular Tumbler Screener",
+      "summary": "Engineered to replicate gentle manual three-dimensional panning so fragile granules, crystalline ingredients, and high-value fine powders separate cleanly across multiple decks without particle breakage. Adjustable radial and tangential tilt angles control residence time across the full screen surface.",
+      "group": 2,
+      "metrics": [
+        [
+          "Diameter",
+          "1,000–1,500 mm"
+        ],
+        [
+          "Screen Decks",
+          "2–4 Decks"
+        ],
+        [
+          "Motion Type",
+          "Low-G 3D Tumbling"
+        ],
+        [
+          "Contact Grade",
+          "AISI 304 / 316L"
+        ]
+      ],
+      "features": [
+        "Low-acceleration tumbling motion extends screen life and protects brittle granules from attrition.",
+        "Modular stacked decks accept bouncing-ball trays, air-knife cleaners, or ultrasonic mesh upgrades.",
+        "Full-perimeter quick-release clamp bands allow single-operator deck access and routine inspection."
+      ],
+      "specs": {
+        "title": "Technical Specifications — Reference Range",
+        "rows": [
+          [
+            "Model Series",
+            "SK-TS1200"
+          ],
+          [
+            "Effective Screen Diameter",
+            "1,000–1,500 mm"
+          ],
+          [
+            "Number of Decks",
+            "2–4 decks (3–5 particle fractions)"
+          ],
+          [
+            "Screening Motion",
+            "Adjustable 3D radial and tangential tumbling"
+          ],
+          [
+            "Mesh Cleaning Options",
+            "Silicone bouncing balls, rotary brush, air knife, or ultrasonic"
+          ],
+          [
+            "Product-Contact Material",
+            "Uncoated AISI 304 / 316L stainless steel"
+          ],
+          [
+            "Internal Surface Finish",
+            "Ra <= 0.4–0.6 μm satin / mirror polish"
+          ],
+          [
+            "Gaskets & Seals",
+            "Food-grade metal-detectable blue silicone"
+          ],
+          [
+            "Power Supply",
+            "220V–480V, 50/60 Hz (configured to local grid)"
+          ],
+          [
+            "Optional Upgrades",
+            "Pneumatic deck lift; dust-tight flexible sleeves; Ex motor"
+          ]
+        ]
+      },
+      "note": "Deck count and tilt settings are matched to particle size distribution during application sizing.",
+      "applications": "Milk powder and food ingredients, pharmaceutical granules, polymer resin beads, fine mineral and chemical salts.",
+      "photos": [
+        [
+          "m03-02",
+          "Multi-deck sanitary tumbler stack on Indigo Steel drive base"
+        ],
+        [
+          "m03-04",
+          "Continuous clean-powder feed through enclosed flexible sleeve"
+        ],
+        [
+          "m03-06",
+          "Multi-deck installation on production plant floor"
+        ]
+      ]
+    },
+    {
+      "module": "MODULE 02 · TUMBLER SCREENING",
+      "code": "SK-TS1800U",
+      "name": "High-Capacity Ultrasonic Anti-Iron Tumbler Screener",
+      "summary": "Built for demanding lithium-ion battery material and specialty chemical plants that require high hourly tonnage alongside strict control over magnetic contamination and fine-mesh blinding. Large 1,600–2,000 mm stainless decks pair with ultrasonic excitation and optional anti-iron contact protection.",
+      "group": 2,
+      "metrics": [
+        [
+          "Diameter",
+          "1,600–2,000 mm"
+        ],
+        [
+          "Screen Decks",
+          "1–5 Decks"
+        ],
+        [
+          "Mesh Anti-Blinding",
+          "35–38 kHz Ultrasonic"
+        ],
+        [
+          "Iron Control",
+          "Magnetic / PTFE Opt."
+        ]
+      ],
+      "features": [
+        "Large screening area delivers sustained high-mesh throughput in compact vertical footprints.",
+        "Optional internal PTFE / polymer lining and sanitary magnetic grates limit ferrous contamination in battery powders.",
+        "Multi-outlet spouts rotate 360 degrees to align cleanly with downstream conveying chutes or FIBC packers."
+      ],
+      "specs": {
+        "title": "Technical Specifications — Reference Range",
+        "rows": [
+          [
+            "Model Series",
+            "SK-TS1800U"
+          ],
+          [
+            "Effective Screen Diameter",
+            "1,600–2,000 mm"
+          ],
+          [
+            "Number of Decks",
+            "1–5 decks (up to 6 particle fractions)"
+          ],
+          [
+            "Anti-Blinding System",
+            "35–38 kHz ultrasonic system + optional bouncing-ball assist"
+          ],
+          [
+            "Anti-Iron Protection",
+            "Optional PTFE / polymer contact lining & magnetic grate bars"
+          ],
+          [
+            "Product-Contact Material",
+            "Uncoated AISI 304 / 316L stainless steel (lined options)"
+          ],
+          [
+            "Internal Surface Finish",
+            "Ra <= 0.4–0.6 μm sanitary finish"
+          ],
+          [
+            "Gaskets & Seals",
+            "Food-grade metal-detectable blue silicone or PTFE"
+          ],
+          [
+            "Power Supply",
+            "220V–480V, 50/60 Hz (3-phase industrial grid)"
+          ],
+          [
+            "Optional Upgrades",
+            "Pneumatic deck-lifting system; dual-frequency ultrasonic; Ex electricals"
+          ]
+        ]
+      },
+      "note": "Anti-iron lining thickness and magnetic bar gauss rating are configured according to cathode, anode, or chemical spec sheets.",
+      "applications": "Lithium iron phosphate (LFP), graphite anode powder, ternary battery precursors, high-volume fine chemicals.",
+      "photos": [
+        [
+          "m04-02",
+          "Sanitary magnetic bar grate for ferrous particle capture"
+        ],
+        [
+          "m04-05",
+          "Large-diameter ultrasonic precision woven screen ring"
+        ],
+        [
+          "m04-07",
+          "Dual high-capacity tumbler units operating on factory line"
+        ]
+      ]
+    },
+    {
+      "module": "MODULE 03 · DUST-FREE BAG DUMPING",
+      "code": "SK-BD400",
+      "name": "Negative-Pressure Dust-Free Bag Dump Station",
+      "summary": "Controls airborne dust when operators empty 10 to 50 kg bags of fine powder into process lines. An integral exhaust fan pulls air across the open front hood while pulse-jet filter cartridges capture fugitive dust and return it cleanly into the lower hopper.",
+      "group": 3,
+      "metrics": [
+        [
+          "Hood Contact",
+          "AISI 304 / 316L"
+        ],
+        [
+          "Dust Capture",
+          "Pulse-Jet Cartridges"
+        ],
+        [
+          "Operator Safety",
+          "Hinged Safety Grate"
+        ],
+        [
+          "Discharge",
+          "Flange / Tri-Clamp"
+        ]
+      ],
+      "features": [
+        "Sloped hinged hood with gas-spring assist keeps bag tipping ergonomic and directs airflow inward.",
+        "Automatic reverse-pulse filter cleaning drops captured product back into the batch with minimal loss.",
+        "Removable safety grate traps torn paper, twine, and hard lumps before material enters downstream equipment."
+      ],
+      "specs": {
+        "title": "Technical Specifications — Reference Range",
+        "rows": [
+          [
+            "Model Series",
+            "SK-BD400"
+          ],
+          [
+            "Product-Contact Material",
+            "Uncoated AISI 304 / 316L stainless steel"
+          ],
+          [
+            "Non-Contact Frame & Box",
+            "Matte RAL 5022 Midnight Indigo Steel coated structure"
+          ],
+          [
+            "Dust Filtration System",
+            "Built-in pulse-jet PTFE / polyester filter cartridges"
+          ],
+          [
+            "Compressed Air Supply",
+            "0.5–0.6 MPa dry oil-free air (for reverse-pulse valves)"
+          ],
+          [
+            "Hopper Assist Options",
+            "Pneumatic bin vibrator or fluidizing pads"
+          ],
+          [
+            "Safety Features",
+            "Removable stainless safety grate & hood limit switch"
+          ],
+          [
+            "Outlet Interface",
+            "Sanitary tri-clamp, butterfly valve, or rotary airlock flange"
+          ],
+          [
+            "Power Supply",
+            "220V–480V, 50/60 Hz (fan & pulse controller)"
+          ],
+          [
+            "Optional Upgrades",
+            "Glovebox containment front; empty-bag compactor; Ex electricals"
+          ]
+        ]
+      },
+      "note": "Exhaust airflow and filter area are sized to powder fineness and bag-emptying rate.",
+      "applications": "Flour, milk powder, cocoa, starch, pharmaceutical excipients, pigments, polymer additives, battery salts.",
+      "photos": [
+        [
+          "m05-02",
+          "Open hinged hood showing removable stainless safety grate"
+        ],
+        [
+          "m05-05",
+          "High-containment stainless glove-port hood option"
+        ],
+        [
+          "m05-06",
+          "Mobile dust-free bag dump unit with side control box"
+        ]
+      ]
+    },
+    {
+      "module": "MODULE 03 · DUST-FREE BAG DUMPING",
+      "code": "SK-BD400S",
+      "name": "Integrated Bag Dump & Check-Sifter Station",
+      "summary": "Combines manual dust-free bag opening and direct inline check screening inside a single compact frame. Powder drops straight from the negative-pressure dumping hood into a bottom-mounted 316L vibrating screener, removing bag debris and agglomerates in one controlled step.",
+      "group": 3,
+      "metrics": [
+        [
+          "Integration",
+          "Dump + Check Sifter"
+        ],
+        [
+          "Contact Grade",
+          "AISI 304 / 316L"
+        ],
+        [
+          "Dust Control",
+          "Side Pulse Collector"
+        ],
+        [
+          "Footprint",
+          "Single Skid Frame"
+        ]
+      ],
+      "features": [
+        "Direct-coupled bottom circular sifter eliminates intermediate chutes and saves vertical ceiling height.",
+        "Side-mounted pulse-jet dust collector and control cabinet keep service access clear of the sifter clamps.",
+        "Optional ultrasonic screen kit prevents blinding when dumping sticky, fatty, or static-prone fine ingredients."
+      ],
+      "specs": {
+        "title": "Technical Specifications — Reference Range",
+        "rows": [
+          [
+            "Model Series",
+            "SK-BD400S"
+          ],
+          [
+            "Station Configuration",
+            "Negative-pressure bag dump hood + integral bottom sifter"
+          ],
+          [
+            "Integrated Sifter Size",
+            "600–1,000 mm diameter sanitary vibrating screener"
+          ],
+          [
+            "Dust Filtration",
+            "Side-mounted pulse-jet cartridge housing (PTFE optional)"
+          ],
+          [
+            "Product-Contact Material",
+            "Uncoated AISI 304 / 316L stainless steel"
+          ],
+          [
+            "Internal Surface Finish",
+            "Ra <= 0.4–0.6 μm sanitary polish"
+          ],
+          [
+            "Gaskets & Seals",
+            "Food-grade metal-detectable blue silicone"
+          ],
+          [
+            "Discharge Interface",
+            "Direct feed to vacuum pickup adapter, rotary valve, or mixer"
+          ],
+          [
+            "Power Supply",
+            "220V–480V, 50/60 Hz (integrated control cabinet)"
+          ],
+          [
+            "Optional Upgrades",
+            "Ultrasonic de-blinding kit; magnetic trap bar; mobile casters"
+          ]
+        ]
+      },
+      "note": "Bottom discharge elevation can be tailored to clear existing vacuum feed wands, IBC bins, or screw feeders.",
+      "applications": "Food seasoning pre-mixes, bakery additives, pharmaceutical granulation charging, fine chemical batching.",
+      "photos": [
+        [
+          "m06-03",
+          "Internal washdown spray detail for rapid sanitary cleaning"
+        ],
+        [
+          "m06-08",
+          "Integrated sanitary sifter positioned beneath dump hood"
+        ],
+        [
+          "m06-09",
+          "Compact station discharging directly into plant process line"
+        ]
+      ]
+    },
+    {
+      "module": "MODULE 04 · ENCLOSED VACUUM TRANSFER",
+      "code": "SK-VF300",
+      "name": "Pneumatic Venturi Sanitary Vacuum Powder Feeder",
+      "summary": "Transfers dry powders cleanly from drums, bag dump hoppers, or sifter outlets into mixers, tablet presses, and packaging machines using plant compressed air. With no rotating impellers in the vacuum generator, the compact 316L body disassembles quickly by hand for thorough sanitation.",
+      "group": 4,
+      "metrics": [
+        [
+          "Vacuum Drive",
+          "Multi-Stage Venturi"
+        ],
+        [
+          "Contact Grade",
+          "Uncoated AISI 316L"
+        ],
+        [
+          "Filter Media",
+          "PTFE / Sintered 316L"
+        ],
+        [
+          "Disassembly",
+          "Tool-Free Tri-Clamps"
+        ]
+      ],
+      "features": [
+        "Compressed-air multi-stage venturi operates quietly with low heat rise and minimal moving wear parts.",
+        "Automatic compressed-air reverse-pulse tank cleans PTFE or sintered 316L filter elements after every cycle.",
+        "Modular tri-clamp body rings and smooth conical hopper walls allow fast inspection and washdown."
+      ],
+      "specs": {
+        "title": "Technical Specifications — Reference Range",
+        "rows": [
+          [
+            "Model Series",
+            "SK-VF300"
+          ],
+          [
+            "Vacuum Generator",
+            "Compressed-air multi-stage venturi ejector"
+          ],
+          [
+            "Typical Conveying Scope",
+            "Compact batch transfer (short-to-medium lift & run)"
+          ],
+          [
+            "Product-Contact Material",
+            "Uncoated AISI 316L stainless steel (304 optional)"
+          ],
+          [
+            "Internal Surface Finish",
+            "Ra <= 0.4–0.6 μm sanitary polish"
+          ],
+          [
+            "Filter Element Options",
+            "Food-grade PTFE cartridge or sintered 316L metal filter"
+          ],
+          [
+            "Filter Cleaning",
+            "Automatic pneumatic reverse-pulse blowback"
+          ],
+          [
+            "Compressed Air Input",
+            "0.5–0.6 MPa clean, dry, oil-free plant air"
+          ],
+          [
+            "Seals & Clamps",
+            "Food-grade blue detectable silicone & sanitary tri-clamps"
+          ],
+          [
+            "Optional Upgrades",
+            "Level sensor control; fluidizing discharge cone; pickup wand"
+          ]
+        ]
+      },
+      "note": "Actual transfer rate depends on conveying distance, elevation, bulk density, and air supply volume.",
+      "applications": "Tablet press and capsule filler charging, ribbon mixer loading, VFFS packaging hopper top-up, cleanroom drum transfer.",
+      "photos": [
+        [
+          "m07-02",
+          "Sanitary tri-clamp connection and vacuum receiver body"
+        ],
+        [
+          "m07-03",
+          "Quick-access filter module and stainless housing view"
+        ],
+        [
+          "m07-08",
+          "Cleanroom operator transferring powder via sanitary pickup lance"
+        ]
+      ]
+    },
+    {
+      "module": "MODULE 04 · ENCLOSED VACUUM TRANSFER",
+      "code": "SK-VF1500E",
+      "name": "Electric Roots-Blower High-Flow Vacuum Feeder",
+      "summary": "Built for continuous higher-throughput enclosed powder conveying where compressed-air capacity is limited or sustained vacuum flow is needed. An independent electric Roots vacuum pump skid pairs with a large-volume 316L receiving hopper and dedicated control enclosure.",
+      "group": 4,
+      "metrics": [
+        [
+          "Vacuum Drive",
+          "Electric Roots Pump"
+        ],
+        [
+          "Pump Mount",
+          "Independent Skid"
+        ],
+        [
+          "Contact Hopper",
+          "Uncoated 304 / 316L"
+        ],
+        [
+          "Control",
+          "Timed / Level Auto"
+        ]
+      ],
+      "features": [
+        "Dedicated electric vacuum pump lowers ongoing energy cost compared to high-volume compressed-air ejectors.",
+        "Separate floor-mounted pump skid isolates motor heat and vibration away from the overhead 316L receiving bin.",
+        "Large-diameter flap or butterfly discharge valve and automatic filter pulsing maintain steady batch cycling."
+      ],
+      "specs": {
+        "title": "Technical Specifications — Reference Range",
+        "rows": [
+          [
+            "Model Series",
+            "SK-VF1500E"
+          ],
+          [
+            "Vacuum Drive",
+            "Electric Roots blower or oil-free vacuum pump skid"
+          ],
+          [
+            "Duty Profile",
+            "Continuous higher-throughput enclosed batch conveying"
+          ],
+          [
+            "Product-Contact Material",
+            "Uncoated AISI 304 / 316L stainless steel"
+          ],
+          [
+            "Non-Contact Skid & Frame",
+            "Matte RAL 5022 Midnight Indigo Steel structural frame"
+          ],
+          [
+            "Filter Elements",
+            "Multi-cartridge PTFE or sintered 316L with reverse-pulse cleaning"
+          ],
+          [
+            "Discharge Options",
+            "Pneumatic flap valve, sanitary butterfly valve, or rotary valve"
+          ],
+          [
+            "Control System",
+            "PLC timed cycle with optional high/low hopper level sensors"
+          ],
+          [
+            "Power Supply",
+            "220V–480V, 50/60 Hz (3-phase industrial grid)"
+          ],
+          [
+            "Optional Upgrades",
+            "Secondary safety filter; load-cell weighing; Ex-rated motor"
+          ]
+        ]
+      },
+      "note": "Designed for in-plant modular conveying runs; excludes multi-building 100 m+ plant-wide pneumatic pipework EPC.",
+      "applications": "Bulk mixer and reactor charging, high-volume food ingredient transfer, battery powder dosing, chemical batch lines.",
+      "photos": [
+        [
+          "m08-02",
+          "Sanitary receiver hopper with discharge valve assembly"
+        ],
+        [
+          "m08-03",
+          "Heavy-duty stainless elbow and tri-clamp transfer manifold"
+        ],
+        [
+          "m08-06",
+          "Floor-mounted Indigo Steel vacuum pump skid paired with 316L receiver"
+        ]
+      ]
+    },
+    {
+      "module": "MODULE 04 · ENCLOSED VACUUM TRANSFER",
+      "code": "SK-MOD3000",
+      "name": "Compact Skid-Mounted Closed-Loop Powder Module",
+      "summary": "Integrates dust-free bag dumping, ultrasonic or check screening, and sanitary vacuum transfer into a pre-aligned compact module. Ships factory-tested as flange-ready sub-skids so buyers link bag opening straight to mixers or packaging lines without heavy overseas civil construction.",
+      "group": 4,
+      "metrics": [
+        [
+          "Process Chain",
+          "Dump + Screen + Feed"
+        ],
+        [
+          "Installation",
+          "Flange-Ready Skids"
+        ],
+        [
+          "Contact Path",
+          "Fully Enclosed 316L"
+        ],
+        [
+          "Control",
+          "Unified Local Panel"
+        ]
+      ],
+      "features": [
+        "Single-vendor interface matching removes flange mismatches between bag dump, sifter, and vacuum intake.",
+        "Interlocked local control coordinates dust collector, sifter run-time, and vacuum receiver level calls cleanly.",
+        "Pre-run factory trial verifies material flow across all three stages before export crating."
+      ],
+      "specs": {
+        "title": "Technical Specifications — Reference Range",
+        "rows": [
+          [
+            "Model Series",
+            "SK-MOD3000"
+          ],
+          [
+            "Integrated Modules",
+            "SK-BD bag dump + SK-US/TS sifter + SK-VF vacuum feeder"
+          ],
+          [
+            "Transfer Architecture",
+            "Enclosed negative-pressure sanitary pipeline & flexible hose"
+          ],
+          [
+            "Product-Contact Material",
+            "Uncoated AISI 304 / 316L stainless steel"
+          ],
+          [
+            "Non-Contact Frame & Panel",
+            "Matte RAL 5022 Midnight Indigo Steel coated frames"
+          ],
+          [
+            "Seals & Hoses",
+            "Blue detectable silicone gaskets & food-grade static-dissipative hose"
+          ],
+          [
+            "Control Integration",
+            "Unified local PLC / relay interlock cabinet"
+          ],
+          [
+            "Power & Air Utility",
+            "220V–480V, 50/60 Hz + 0.5–0.6 MPa dry compressed air"
+          ],
+          [
+            "Commissioning Scope",
+            "Skid bolting, flange clamping & remote startup support"
+          ],
+          [
+            "Optional Upgrades",
+            "Magnetic trap; check-weighing load cells; dual-station layout"
+          ]
+        ]
+      },
+      "note": "Layout height and discharge point are tailored to each customer's downstream mixer, press, or packaging inlet.",
+      "applications": "Complete cleanroom charging loops for food blends, pharmaceutical granulation, battery materials, and fine chemicals.",
+      "photos": [
+        [
+          "m09-03",
+          "Dual vacuum receivers mounted directly over circular sifters"
+        ],
+        [
+          "m09-06",
+          "Enclosed cleanroom vacuum transfer loop on smooth plant floor"
+        ],
+        [
+          "m09-07",
+          "Operator-level big-bag, dump hopper, and vacuum receiver module"
+        ]
+      ]
+    },
+    {
+      "module": "CONSUMABLES & SPARE PARTS",
+      "code": "SK-SP",
+      "name": "Quick-Clamp Screens, Ultrasonic Kits & Sanitary Consumables",
+      "summary": "Keep SIFTKOR screening and vacuum conveying lines running cleanly with matched replacement wear parts stocked by model serial number. All contact elastomers and wire meshes follow the same material and sizing specifications as original factory builds.",
+      "group": 5,
+      "metrics": [
+        [
+          "Quick-Clamp 316L Screen Frames",
+          "20 to 635 mesh"
+        ],
+        [
+          "Ultrasonic Transducers & Resonator Grids",
+          "35–38 kHz"
+        ],
+        [
+          "Blue Metal-Detectable Silicone Seals",
+          "RAL 5002"
+        ],
+        [
+          "PTFE & Sintered 316L Filter Cartridges",
+          "PTFE / Sintered 316L"
+        ]
+      ],
+      "features": [
+        [
+          "01 Quick-Clamp 316L Screen Frames",
+          "Pre-tensioned 304/316L woven stainless mesh rings from 20 to 635 mesh, ready for fast drop-in replacement without on-site re-meshing."
+        ],
+        [
+          "02 Ultrasonic Transducers & Resonator Grids",
+          "Matched 35–38 kHz ultrasonic generators, cables, converters, and bonded resonator mesh rings for fine-powder anti-blinding upgrades."
+        ],
+        [
+          "03 Blue Metal-Detectable Silicone Seals",
+          "Food-grade RAL 5002 blue silicone perimeter gaskets, deck U-seals, and clamp handle grips for clear visual and detector checks."
+        ],
+        [
+          "04 PTFE & Sintered 316L Filter Cartridges",
+          "Pleated PTFE-membrane cartridges and washable sintered 316L stainless elements for bag dump dust collectors and vacuum feeders."
+        ]
+      ],
+      "specs": {
+        "title": "Standard Spare Parts Reference Guide",
+        "columns": [
+          "Part Group",
+          "Compatible Series",
+          "Material / Grade",
+          "Sizing Basis"
+        ],
+        "rows": [
+          [
+            "Quick-Change Screen Frames",
+            "SK-US600 / US1200 / TS1200 / TS1800U / BD400S",
+            "AISI 304 / 316L woven mesh (20–635 mesh)",
+            "Diameter & mesh aperture"
+          ],
+          [
+            "Ultrasonic Resonator & Transducer Kit",
+            "SK-US600 / US1200 / TS1800U",
+            "35–38 kHz generator + 316L resonator frame",
+            "Screen diameter & voltage"
+          ],
+          [
+            "Metal-Detectable Silicone Seal Pack",
+            "All SK-US / SK-TS / SK-BD / SK-VF units",
+            "Food-grade blue detectable silicone / PTFE",
+            "Machine model & serial no."
+          ],
+          [
+            "Dust & Vacuum Filter Cartridges",
+            "SK-BD400 / BD400S / VF300 / VF1500E",
+            "Pleated PTFE or sintered 316L stainless",
+            "Cartridge OD, length & mount"
+          ],
+          [
+            "Quick-Release Clamps & Flex Sleeves",
+            "All SK- modular interfaces",
+            "304/316L clamps + food-grade silicone sleeves",
+            "Clamp diameter & flange size"
+          ]
+        ]
+      },
+      "note": "Quote your SIFTKOR serial number (SK-XXXX) for verified dimensional fit and consolidated air-courier dispatch.",
+      "applications": "Ongoing preventive maintenance & swap kits",
+      "photos": [
+        [
+          "m10-01",
+          "Pre-tensioned 316L precision woven mesh frames"
+        ],
+        [
+          "m10-03",
+          "Ultrasonic generator controller and bonded resonator ring"
+        ],
+        [
+          "m10-04",
+          "Close-up of woven stainless wire mesh with blue silicone seal"
+        ],
+        [
+          "m10-05",
+          "Pleated stainless and PTFE filter cartridge cluster"
+        ]
+      ]
+    }
+  ],
+  "matrix": {
+    "title": "Phase 1 Model Quick-Selection Matrix",
+    "columns": [
+      "Model",
+      "Module",
+      "Primary Role",
+      "Key Size / Scope",
+      "Typical Media"
+    ],
+    "rows": [
+      [
+        "SK-US600",
+        "Ultrasonic Screening",
+        "Compact sanitary check & fine sifting",
+        "600 mm dia., 1 deck, 35–38 kHz",
+        "Pharma excipients, lab & pilot powders"
+      ],
+      [
+        "SK-US1200",
+        "Ultrasonic Screening",
+        "Multi-deck industrial fine screening",
+        "1,000–1,500 mm, 1–3 decks, 100–635 mesh",
+        "Spices, metal powders, specialty chemicals"
+      ],
+      [
+        "SK-TS1200",
+        "Tumbler Screening",
+        "Gentle multi-fraction precision grading",
+        "1,000–1,500 mm, 2–4 decks",
+        "Food granules, APIs, fragile crystals"
+      ],
+      [
+        "SK-TS1800U",
+        "Tumbler Screening",
+        "High-capacity ultrasonic anti-iron grading",
+        "1,600–2,000 mm, 1–5 decks, anti-iron",
+        "Graphite, LFP cathode & battery powders"
+      ],
+      [
+        "SK-BD400",
+        "Bag Dumping",
+        "Negative-pressure manual bag unloading",
+        "304/316L hood + pulse-jet dust collector",
+        "10–50 kg bags of food & chemical powder"
+      ],
+      [
+        "SK-BD400S",
+        "Bag Dumping",
+        "Integrated bag dumping & safety screening",
+        "Bag dump hood + direct bottom 316L sifter",
+        "Single-step de-lumping & foreign-body check"
+      ],
+      [
+        "SK-VF300",
+        "Vacuum Transfer",
+        "Compressed-air hygienic powder feeding",
+        "Venturi drive, 316L hopper, PTFE filter",
+        "Mixers, tablet presses, packing hoppers"
+      ],
+      [
+        "SK-VF1500E",
+        "Vacuum Transfer",
+        "Continuous high-flow vacuum conveying",
+        "Electric Roots pump skid + 316L receiver",
+        "Higher-throughput batch & bulk reactors"
+      ],
+      [
+        "SK-MOD3000",
+        "Closed-Loop Skid",
+        "Combined dump, screen & vacuum transfer",
+        "Pre-piped compact sanitary skid",
+        "Dust-tight multi-step cleanroom lines"
+      ],
+      [
+        "SK-SP",
+        "Sanitary Spares",
+        "Replacement screens, seals & cartridges",
+        "Quick-clamp frames, resonators, filters",
+        "Ongoing preventive maintenance & swap kits"
+      ]
+    ],
+    "note": "Specifications reflect Phase 1 modular reference ranges. Final sizing is confirmed by bulk density, moisture, particle distribution, and optional factory trial screening."
+  },
+  "actions": [
+    "Request Quote for <MODEL>",
+    "WhatsApp Sizing (<MODEL>)",
+    "Download Full v1.0 Catalog (PDF, 9.6 MB)"
+  ],
+  "support": [
+    [
+      "Pre-Shipment Video FAT",
+      "Dry-run vibration, ultrasonic, and vacuum checks recorded on video before export crating."
+    ],
+    [
+      "Multi-Voltage Export Build",
+      "Wired for 220V, 380V, 415V, or 480V at 50/60 Hz to match your plant power supply."
+    ],
+    [
+      "Serial-Tracked Spare Parts",
+      "Laser-etched SK- serial plate ensures verified fit on replacement screens, seals, and filters."
+    ]
+  ],
+  "related": "Pair with Compatible SIFTKOR Modules"
+}
