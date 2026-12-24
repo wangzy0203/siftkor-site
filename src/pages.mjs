@@ -1,7 +1,7 @@
-import {site,ui,json,esc,map,codeLink,hrefFor,systemUrl,waUrl,catalog,button,link,img,machine,rings,facts,gallery,band,table,heading,intro,icons,products,sectorKeys,sectors,library,articleUrl,phone,whatsapp} from './components.mjs';
+import {site,ui,json,esc,map,codeLink,hrefFor,homeUrl,systemUrl,waUrl,catalog,button,link,img,machine,rings,facts,gallery,band,table,heading,intro,icons,products,sectorKeys,sectors,library,articleUrl,phone,whatsapp} from './components.mjs';
 import {home,hub,detail} from './shop.mjs';
-const photo=(key,title)=>`<div class="stage-photo">${img(key,title,true)}</div>`;
-const plate=i=>`<div class="plate">${rings()}${machine(i,true)}</div>`;
+const photo=(key,title)=>`<div class="stage-photo">${img(key,title,'high')}</div>`;
+const plate=i=>`<div class="plate">${rings()}${machine(i,'high')}</div>`;
 function systems(ctx){
   const s=json('systems');
   const layouts=map(s.layouts,([title,p],i)=>{
@@ -43,7 +43,7 @@ const guides=['m02-04','m09-07','m10-04'];
 const byline=a=>`<div class="byline"><time datetime="${a.date}">${a.date}</time><span>${a.time}</span></div>`;
 function resources(ctx){
   const [title,details,label]=library.catalog;
-  const feature=`<a href="${catalog}" download class="cover">${img('catalog',title,true)}</a>`;
+  const feature=`<a href="${catalog}" download class="cover">${img('catalog',title,'high')}</a>`;
   const card=`<div class="download-card"><h2>${esc(title)}</h2><p>${esc(details)}</p>${button(catalog,label,'primary','download')}</div>`;
   const cards=`<div class="guides">${map(library.articles,(a,i)=>`<a href="${articleUrl(i)}"><div class="crop">${img(guides[i],a.tag)}</div><div class="eyebrow">${a.tag}</div><h3>${esc(a.title)}</h3>${byline(a)}<span class="text-link">${ui['Read Guide Link']}${icons.arrow}</span></a>`)}</div>`;
   const faq=`<div class="questions">${map(library.faq,([q,a])=>`<details><summary>${esc(q)}</summary><p>${codeLink(a)}</p></details>`)}</div>`;
@@ -83,9 +83,9 @@ function contact(ctx){
     <button type="button" class="btn secondary" id="wa-brief" data-base="${whatsapp}">${esc(wa)}${icons.wa}</button>
     <button type="button" class="btn secondary" id="copy" data-success="${success}" data-fallback="${fail}">${copy}</button></div>
     <p id="notice" role="status"></p></section></div>`;
-  const direct=[site.origin,'mailto:'+ui['Direct Email Link Label'],'tel:'+phone];
+  const direct=[homeUrl,'mailto:'+ui['Direct Email Link Label'],'tel:'+phone];
   const contactCard=`<aside class="direct"><dl>${map(site.contact,([label,value],i)=>`<div><dt>${esc(label)}</dt><dd>${i<3?link(direct[i],value):esc(value)}</dd></div>`)}</dl>
-    <div class="qr">${map([site.origin,whatsapp],(url,i)=>`<a href="${url}"${i?' target="_blank" rel="noopener noreferrer"':''}>${img(i?'qr-whatsapp':'qr-site',ui['QR Caption '+(i+1)])}${ui['QR Caption '+(i+1)]}</a>`)}</div></aside>`;
+    <div class="qr">${map([homeUrl,whatsapp],(url,i)=>`<a href="${url}"${i?' target="_blank" rel="noopener noreferrer"':''}>${img(i?'qr-whatsapp':'qr-site',ui['QR Caption '+(i+1)])}${ui['QR Caption '+(i+1)]}</a>`)}</div></aside>`;
   return intro(ctx,c.intro,`<div class="signal">${rings()}${icons.mail}</div>`,'','compact contact')+band(form+contactCard,'inquiry');
 }
 function legal(ctx,i){

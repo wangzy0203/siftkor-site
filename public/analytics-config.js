@@ -1,7 +1,7 @@
 (() => {
   const config = {
-    GA4_MEASUREMENT_ID: "",
-    CLARITY_PROJECT_ID: ""
+    GA4_MEASUREMENT_ID: "G-1ZZG14NF9P",
+    CLARITY_PROJECT_ID: "zxzg0vlk2l"
   };
   if (location.hostname !== "siftkor.com") return;
   const ga = /^G-[A-Z0-9]{10}$/.test(config.GA4_MEASUREMENT_ID);

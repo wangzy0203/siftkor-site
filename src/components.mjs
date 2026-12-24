@@ -3,6 +3,7 @@ export const json=name=>JSON.parse(readFileSync(new URL(`./${name}.json`,import.
 export const site=json('global'), ui=site.ui, routes=json('routes'), icons=json('icons'), photos=json('images');
 export const equipment=json('equipment'), products=equipment.products, library=json('resources'), sectors=json('applications');
 export const catalog=site.footer[1][1].at(-1)[1], phone=site.contact[2][1].replace(/\s/g,''), whatsapp='https://wa.me/'+phone.slice(1);
+export const homeUrl=site.origin+'/';
 export const systemUrl='/contact/?system=closed-loop-module';
 export const map=(array,fn)=>array.map(fn).join('');
 export const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
@@ -21,14 +22,15 @@ export function context(path){
     system?ui['System Contextual WhatsApp Greeting Template']:site.greeting;
   return {path,model,inquiry,wa:waUrl(greeting)};
 }
-export function img(key,alt,priority=false,cls=''){
+export function img(key,alt,mode='lazy',cls=''){
   const [w,h]=photos[key]||({wordmark:[1280,208],'qr-site':[256,256],'qr-whatsapp':[256,256]})[key];
   if(!alt) throw Error('Missing alt '+key);
-  return `<img src="/images/${key}.${photos[key]?'webp':'svg'}" width="${w}" height="${h}" class="${cls}" alt="${esc(alt)}" draggable="false" ${priority?'fetchpriority="high"':'loading="lazy"'}>`;
+  const loading=mode==='lazy'?' loading="lazy" decoding="async"':mode==='high'?' fetchpriority="high"':'';
+  return `<img src="/images/${key}.${photos[key]?'webp':'svg'}" width="${w}" height="${h}" class="${cls}" alt="${esc(alt)}" draggable="false"${loading}>`;
 }
-export function machine(i,priority=false){
+export function machine(i,mode){
   const p=products[i];
-  return img(modelImg(i),p.code+' '+p.name,priority,'machine');
+  return img(modelImg(i),p.code+' '+p.name,mode,'machine');
 }
 export const ext=url=>url.startsWith(whatsapp)?' target="_blank" rel="noopener noreferrer"':url===catalog?' download':'';
 export function link(url,text,cls='',icon=''){
@@ -83,7 +85,7 @@ function nav(ctx){
   return `<nav class="main-nav" aria-label="${ui['Primary Navigation ARIA Label']}">${map(site.nav,([label,url])=>`<a href="${url}"${ctx.path.startsWith(url)?' aria-current="'+(ctx.path===url?'page':'true')+'"':''}>${label}</a>`)}</nav>
   ${button(ctx.inquiry,site.quote,'primary quote','open')}`;
 }
-const brand=()=>`<a href="/" class="wordmark" aria-label="${ui['Brand Home ARIA Label']}">${img('wordmark',site.brand,true)}</a>`;
+const brand=()=>`<a href="/" class="wordmark" aria-label="${ui['Brand Home ARIA Label']}">${img('wordmark',site.brand,'auto')}</a>`;
 export function header(ctx){
   return `<a class="skip" href="#main">${ui['Skip Link']}</a>
   <header class="mast"><div class="wrap">${brand()}<div class="wide-nav">${nav(ctx)}</div>
@@ -96,7 +98,7 @@ export function footer(ctx,hasGallery){
   const [domain,email,tel,place]=site.contact.map(x=>x[1]);
   return `<footer><div class="wrap">
   <div class="identity">${brand()}<p>${site.brand} — ${esc(site.slogan)}</p>
-  <div>${link(site.origin,domain)}${link('mailto:'+email,email)}${link('tel:'+phone,tel)}<span>${place}</span></div></div>
+  <div>${link(homeUrl,domain)}${link('mailto:'+email,email)}${link('tel:'+phone,tel)}<span>${place}</span></div></div>
   <nav aria-label="${ui['Footer Navigation ARIA Label']}">${map(site.footer,([title,links])=>`<div><strong>${esc(title)}</strong>${map(links,([text,url])=>link(url,text))}</div>`)}</nav>
   <div class="legal">${site.copyright}</div></div></footer>
   <aside class="dock" aria-label="${ui['Persistent Desktop Dock ARIA Label']}" data-mobile="${ui['Mobile Sticky Bar ARIA Label']}">

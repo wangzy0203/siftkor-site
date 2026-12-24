@@ -13,11 +13,11 @@ if(index.length!==22||new Set(routes.map(r=>r.path)).size!==23)throw Error('Rout
 if(createHash('sha256').update(readFileSync(root+'public'+catalog)).digest('hex')!=='2042e135992b4230c1f166b74cad1cbbdf022c80a9a5297bc87f551d96badc1d')throw Error('Catalog integrity');
 function schema(ctx,meta,article){
   const url=canonical(ctx.path);
-  const org={'@type':'Organization',name:site.legal,legalName:site.legal,url:origin,logo:origin+'/apple-touch-icon.png'};
+  const org={'@type':'Organization',name:site.legal,legalName:site.legal,url:canonical('/'),logo:origin+'/apple-touch-icon.png'};
   const trail={'@type':'BreadcrumbList',itemListElement:crumbs(ctx).map(([name,path],i)=>({'@type':'ListItem',position:i+1,name,item:canonical(path)}))};
   let graph;
   if(ctx.path==='/')graph=[org,{'@type':'WebSite',url,name:site.brand,publisher:{'@type':'Organization',name:site.legal}}];
-  else if(article)graph=[trail,{'@type':'Article',headline:article.title,description:meta.description,datePublished:article.date,
+  else if(article)graph=[trail,{'@type':'Article',headline:article.title,description:meta.description,datePublished:article.date,dateModified:article.date,
     author:org,publisher:org,image:share,mainEntityOfPage:url,url,inLanguage:'en'}];
   else if(ctx.path==='/resources/')graph=[trail,{'@type':'FAQPage',url,mainEntity:library.faq.map(([name,text])=>({'@type':'Question',name,acceptedAnswer:{'@type':'Answer',text}}))}];
   else graph=[trail,{'@type':'WebPage',url,name:meta.title,description:meta.description,inLanguage:'en'}];

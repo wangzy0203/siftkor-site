@@ -2,7 +2,7 @@ import {json,esc,map,codeLink,hrefFor,modelUrl,catalog,button,link,img,machine,r
 function exhibit(h){
   const pins=[[662,392],[152,283],[601,222]];
   const lines=(size,paths)=>`<svg class="lines ${size}" viewBox="0 0 800 780" aria-hidden="true">${map(pins,([x,y],i)=>`<polyline pathLength="1" points="${x},${y} ${paths[i]}"/><circle cx="${x}" cy="${y}" r="4"/>`)}</svg>`;
-  return `<figure class="exhibit"><div class="subject">${machine(1,true)}</div>${rings()}
+  return `<figure class="exhibit"><div class="subject">${machine(1,'high')}</div>${rings()}
   ${lines('large',['746,476 746,608 591,608','152,213 98,159 14,159','668,147 774,147'])}
   ${lines('small',['767,497 767,699 425,699','67,198 67,46 0,46','726,89 798,89'])}
   ${map(h.pins,(s,i)=>`<span class="pin p${i}">${esc(s)}</span>`)}</figure>`;
@@ -36,7 +36,7 @@ function card(i,small=false){
 export function hub(ctx){
   const filters=`<div class="filters" role="group" aria-label="${ui['Product Filter Tablist ARIA Label']}">${map(e.tabs,([name,hash],i)=>`<button type="button" id="${hash?.slice(1)||'all'}" aria-pressed="${!i}">${esc(name)}</button>`)}</div>
   <output class="sr" id="result" aria-live="polite" data-format="${ui['Product Filter Status Announcement']}"></output>`;
-  return intro(ctx,e.intro,`<div class="hub-line">${rings()}${machine(2,true)}${machine(0,true)}</div>`,'','hub')+
+  return intro(ctx,e.intro,`<div class="hub-line">${rings()}${machine(2,'high')}${machine(0,'auto')}</div>`,'','hub')+
   `<div class="wrap catalog-grid">${filters}<div class="results">${map(products,(_,i)=>card(i))}</div></div>`+
   band(table(e.matrix),'fog selection');
 }
@@ -59,7 +59,7 @@ export function detail(ctx,index){
     <h1><span>${p.code}</span> ${esc(p.name)}</h1><p>${esc(p.summary)}</p>
     <div class="actions">${button(ctx.inquiry,quote,'primary','open')}${button(ctx.wa,chat,'secondary','wa')}</div>
     ${link(catalog,pdf,'download-link','download')}</div>
-    <div class="plate">${rings()}<button class="hero-zoom" data-preview type="button" aria-haspopup="dialog" aria-controls="viewer" aria-label="${ui['Photo Lightbox Open ARIA Label']} · ${p.code}">${machine(index,true)}</button></div>
+    <div class="plate">${rings()}<button class="hero-zoom" data-preview type="button" aria-haspopup="dialog" aria-controls="viewer" aria-label="${ui['Photo Lightbox Open ARIA Label']} · ${p.code}">${machine(index,'high')}</button></div>
   </div>
   <dl class="metrics">${map(p.metrics,([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`)}</dl></div></section>`;
   const features=`<div class="features"><h2>${esc(ui[sp?'Spare Categories Heading':'Engineering Features Heading'])}</h2>
